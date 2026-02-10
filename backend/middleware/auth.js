@@ -1,0 +1,1 @@
+const authHandler = (err, req, res, next) => {}

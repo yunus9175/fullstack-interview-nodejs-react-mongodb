@@ -3,6 +3,7 @@ const dotenv = require('dotenv');
 const cors = require('cors');
 const connectDB = require('./config/database');
 const taskRoutes = require('./routes/taskRoutes');
+const authRoutes = require('./routes/authRoutes');
 const errorHandler = require('./middleware/errorHandler');
 
 /**
@@ -44,6 +45,7 @@ app.use(express.json());
  * This keeps the API organized and versioned (could add /api/v1/tasks later)
  */
 app.use('/api/tasks', taskRoutes);
+app.use('/api/auth', authRoutes);
 
 /**
  * Health check endpoint

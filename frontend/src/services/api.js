@@ -15,7 +15,7 @@
  * - Why not use axios? (fetch is native, fewer dependencies for boilerplate)
  */
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
 
 /**
  * Generic fetch wrapper with error handling
